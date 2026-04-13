@@ -1,0 +1,131 @@
+<smil>
+<head>
+<layout>
+ <root-layout/>
+<region id="Text" top="70%" left="0%" height="30%" width="100%" fit="scroll"/>
+<region id="Image" top="0%" left="0%" height="70%" width="100%" fit="meet"/>
+</layout>
+</head>
+<body>
+<par dur="10s">
+<img src="4018eaec-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="466682f9-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="faa5193e-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="d0bb8339-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="f87f52bc-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="5d2679e9-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="0a1bb101-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="2c27c8bd-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="d1f7e2ed-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="59fff15c-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="e9a97474-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="f1ddbade-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="3f735289-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="6a176552-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="7d147348-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="1b6ea61f-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="ee1ae10f-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="97ce1a95-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="cea4971c-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="3c187d67-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="4167f9ed-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="d394a772-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="11baafcd-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="3ecd4a66-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="57d5918d-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="b5be163b-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="4b1af914-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="61bce913-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="2b78926a-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="3f400b8d-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="12b3e6f4-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="5710f9ae-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="7794a930-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="ed8abf09-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="6e09341a-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="6104bf5d-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="def14674-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="db77a7a2-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="f9a111aa-.jpg" region="Image"/>
+</par>
+<par dur="10s">
+<img src="566bd201-.jpg" region="Image"/>
+</par>
+</body>
+</smil>
